@@ -1,0 +1,143 @@
+{
+  "studioName": "Farac Change",
+  "location": "Kozhikode, Kerala",
+  "period": "November 2026",
+  "members": [
+    {
+      "id": "mem-1",
+      "name": "Aysha Fareedha",
+      "role": "Founder & Lead Designer"
+    }
+  ],
+  "orders": [],
+  "budgets": [
+    {
+      "id": "bdg-fabrics",
+      "name": "Fabrics & Silks",
+      "group": "cogs",
+      "allocated": 65000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Kuthampully handloom, Banarasi georgette, organza, and organic kids mulmul.",
+      "comments": []
+    },
+    {
+      "id": "bdg-embroidery",
+      "name": "Embroidery, Zari & Trims",
+      "group": "cogs",
+      "allocated": 28000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Aari work, zardozi threads, pearls, laces, and boutique buttons.",
+      "comments": []
+    },
+    {
+      "id": "bdg-tailoring",
+      "name": "Tailoring & Artisan Wages",
+      "group": "cogs",
+      "allocated": 45000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Master cutter, karigars, embroidery piece-rate wages, and finishing.",
+      "comments": []
+    },
+    {
+      "id": "bdg-rent",
+      "name": "Studio Rent & Utilities",
+      "group": "opex",
+      "allocated": 24000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Mavoor Road boutique showroom rent, KSEB electricity, and fiber internet.",
+      "comments": []
+    },
+    {
+      "id": "bdg-packaging",
+      "name": "Packaging & Boutique Display",
+      "group": "opex",
+      "allocated": 12000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Custom muslin garment bags, woven Farac Change labels, and gift boxes.",
+      "comments": []
+    },
+    {
+      "id": "bdg-marketing",
+      "name": "Bridal Lookbook & Local Ads",
+      "group": "opex",
+      "allocated": 15000,
+      "directSpent": 0,
+      "owner": "Aysha Fareedha",
+      "description": "Kozhikode bridal showcase reel, studio photography, and Instagram boosts.",
+      "comments": []
+    }
+  ],
+  "bankFeed": [],
+  "openingAccounts": [
+    {
+      "id": "acc-cash",
+      "code": "1010",
+      "name": "Cash in Hand (Studio Till)",
+      "section": "asset",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-bank",
+      "code": "1020",
+      "name": "Federal Bank Kozhikode Current A/C",
+      "section": "asset",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-inventory",
+      "code": "1200",
+      "name": "Fabric, Silk & Zari Inventory",
+      "section": "asset",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-equipment",
+      "code": "1500",
+      "name": "Sewing Machines & Studio Fixtures",
+      "section": "asset",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-payables",
+      "code": "2010",
+      "name": "Artisan & Vendor Payables",
+      "section": "liability",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-gst",
+      "code": "2100",
+      "name": "GST Payable (Net)",
+      "section": "liability",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-capital",
+      "code": "3010",
+      "name": "Owner's Capital (Aysha Fareedha)",
+      "section": "equity",
+      "openingBalance": 0,
+      "editable": true
+    },
+    {
+      "id": "acc-retained",
+      "code": "3020",
+      "name": "Retained Earnings (Prior Periods)",
+      "section": "equity",
+      "openingBalance": 0,
+      "editable": true
+    }
+  ],
+  "journalEntries": []
+}
